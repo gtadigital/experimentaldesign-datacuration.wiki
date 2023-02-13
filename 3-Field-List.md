@@ -1,7 +1,7 @@
-## Mask Œuvres (v3)
+## Entity Type: Œuvres
 As developed/finalised in 2021
 
-
+### Mask Œuvres (v3)
 ### Name
 * `Name (Isler)`
 * `Name Language` 
