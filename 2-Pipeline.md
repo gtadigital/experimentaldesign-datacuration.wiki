@@ -1,0 +1,2 @@
+- authoritative data in the CMS (https://collections.gta.arch.ethz.ch)
+- publicly accessible data (tbd)
