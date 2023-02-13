@@ -17,4 +17,9 @@ As developed/finalised in 2021
 * `Substance Surface`
 
 
-Additional Requirements
+## Additional Requirements (as of 13.2.23)
+- `Name de/en`
+- `Ort`
+- `Datierung`
+- `Verlinkung Actor` zB Büro Isler oder Heinz Isler als Autoren
+- `Verlinkung Archivalien`
