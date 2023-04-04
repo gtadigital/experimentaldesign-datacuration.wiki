@@ -1,6 +1,6 @@
 ## Report Isler Project (lm)
 
-### Metadaten 2'600 Projekte / Gebaute Werke werden derzeit überarbeitet 
+**Metadaten 2'600 Projekte / Gebaute Werke werden derzeit überarbeitet**
 - Namen (inkl. englische Name)
 - Actor (Bauherren, Fotographen)
 - Orte 
@@ -15,7 +15,7 @@ Hier kann gta Digital behilflich sein und die Daten migrieren (Zieldatum: Woche 
 - https://github.com/gtadigital/experimentaldesign-datacuration
 
 
-### Identifizierung von Gebauten Werke in Archivdokumenten (Alignment ao->oeu) 
+**Identifizierung von Gebauten Werke in Archivdokumenten** (Alignment ao->oeu) 
 - 1200 Kontaktabzügen von Fotos zu Projekt
 - 800 Physisches Modelle zu Projekten  
 - 200 Texte (Aufnahmen von Afra Häni)
