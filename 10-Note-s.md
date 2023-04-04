@@ -1,21 +1,30 @@
-2'600 Project / Built Works
-- Name (inkl. englische Name)
-- Actor (Bauherr, Fotopgraphe)
-- Ort 
+### Report Isler Project (lm)
+
+2'600 Projekte / Gebaute Werke werden derzeit überarbeitet 
+- Namen (inkl. englische Name)
+- Actor (Bauherren, Fotographen)
+- Orte 
 - Datierung
 
--> wird diese Woche fertig
--> nächste Woche fehlende Daten mit dem Archiv generieren (mit Hilfe von Daniel Weiss)
--> 
+-> Arbeit wird voraussichtlich diese Woche fertig
+-> Nächste Woche wird Leo die fehlende Daten im und gemeinsam mit dem gta Archiv erforschen und nachtragen 
+
+Die englischen Titel liegen sind nicht in den Daten des Archivs eingetragen, sondern in den (ansonsten nicht mehr genutzten) Daten des Isler Tabs
+
+->   
+Migration Titel Egnlih iselr nach titel Englsih englsich Archivs 
+20.25.4.
 
 
-Alignemnt 
-- 1200 Kontakt abzug zu Projekt
-- 800 Physisches Modell zu Projekte -> beide haben keine daten repräsenttion sondern nur Text 
-- 200 Texte (Afra)
 
-- Isler Tab
-- Material
+Identifizierung von Gebauten Werke in Archivdokumenten (Alignment ao->oeu) 
+- 1200 Kontaktabzügen von Fotos zu Projekt
+- 800 Physisches Modelle zu Projekten  
+- 200 Texte (Aufnahmen von Afra Häni)
+
+-> für die Kontaktabzüge und die physischen Modelle existieren in den Daten des Archivs keine Links zu den Projekten/Gebauten Werken (sondern nur teilweise Textinformationen Bemerkungsfeldern). Für die Texte existieren ebenfalls nur Textinformationen in den Bemerkungsfeldern. 
+
+
 
 
 Migration Titel Egnlih iselr nach titel Englsih englsich Archivs 
