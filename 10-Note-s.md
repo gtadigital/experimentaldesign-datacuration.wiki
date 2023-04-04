@@ -1,28 +1,26 @@
-### Report Isler Project (lm)
+## Report Isler Project (lm)
 
-2'600 Projekte / Gebaute Werke werden derzeit überarbeitet 
+### Metadaten 2'600 Projekte / Gebaute Werke werden derzeit überarbeitet 
 - Namen (inkl. englische Name)
 - Actor (Bauherren, Fotographen)
 - Orte 
 - Datierung
 
--> Arbeit wird voraussichtlich diese Woche fertig
--> Nächste Woche wird Leo die fehlende Daten im und gemeinsam mit dem gta Archiv erforschen und nachtragen 
+Die o.s. Arbeit wird voraussichtlich diese Woche fertig. Nächste Woche wird Leo die fehlende Daten gemeinsam mit dem gta Archiv eruieren und nachtragen 
 
-Die englischen Titel liegen sind nicht in den Daten des Archivs eingetragen, sondern in den (ansonsten nicht mehr genutzten) Daten des Isler Tabs
+Zusätzliche Anforderungen: 
+Die englischen Titel sind nicht in den Daten des Archivs eingetragen, sondern in den (ansonsten nicht mehr genutzten) Daten des Isler Tabs. 
 
-->   
-Migration Titel Egnlih iselr nach titel Englsih englsich Archivs 
-20.25.4.
-
+Hier kann gta Digital behilflich sein und die Daten migrieren (Zieldatum: Woche vom 20.-25.4.23)
+- https://github.com/gtadigital/experimentaldesign-datacuration
 
 
-Identifizierung von Gebauten Werke in Archivdokumenten (Alignment ao->oeu) 
+### Identifizierung von Gebauten Werke in Archivdokumenten (Alignment ao->oeu) 
 - 1200 Kontaktabzügen von Fotos zu Projekt
 - 800 Physisches Modelle zu Projekten  
 - 200 Texte (Aufnahmen von Afra Häni)
 
--> für die Kontaktabzüge und die physischen Modelle existieren in den Daten des Archivs keine Links zu den Projekten/Gebauten Werken (sondern nur teilweise Textinformationen Bemerkungsfeldern). Für die Texte existieren ebenfalls nur Textinformationen in den Bemerkungsfeldern. 
+Für die Kontaktabzüge und die physischen Modelle existieren in den Daten des Archivs keine Links zu den Projekten/Gebauten Werken (sondern nur teilweise Textinformationen Bemerkungsfeldern). Für die Texte existieren ebenfalls nur Textinformationen in den Bemerkungsfeldern. 
 
 
 
