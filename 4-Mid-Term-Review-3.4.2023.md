@@ -56,5 +56,5 @@ Die Entscheidung, ob und wie die Textbeiträge aus der Isler-Publikation ebenfal
 
 ## Kritische Punkte
 - es braucht dringend ein Treffen des Isler Teams mit Dani Weiss in der Woche nach Ostern. Leo wird erneut anfragen und ggf. Rückmeldung an Laurent Stalder machen. 
-- 
+- um die Kommunikation zu vereinfachen wird ein Jour Fixe aller drei Parteien eingerichtet: Donnerstag, 10h (13.4., 20.4., 27.4., h versendet eine Einladung). 
 
