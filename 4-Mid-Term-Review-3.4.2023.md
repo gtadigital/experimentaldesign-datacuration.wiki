@@ -1,6 +1,6 @@
 ## Report Isler Project (lm)
 
-**Metadaten 2'600 Projekte / Gebaute Werke werden derzeit überarbeitet**
+**Metadaten 2'600 Projekte / Gebaute Werke** werden derzeit überarbeitet
 - Namen (inkl. englische Name)
 - Actor (Bauherren, Fotographen)
 - Orte 
