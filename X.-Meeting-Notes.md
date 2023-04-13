@@ -1,4 +1,4 @@
-## Jour Fixe 13.4.2023
+## Jour Fixe 13.4.2023, 10-11.05h
 gb / th / lm / aw
 
 **Stand Data Curation (Isler Team)**
@@ -6,7 +6,7 @@ gb / th / lm / aw
 * die [Übernahme der englischen Titel (#18)](https://github.com/gtadigital/experimentaldesign-datacuration/issues/18) aus dem Isler Tab in den Generic Tab kann ab 20.4. erfolgen 
 
 
-**Stand Data Alignment Archival Objects -> Digital Objects **
+**Stand Data Alignment Archival Objects -> Digital Objects**
 - Exporte laufen derzeit und werden 13.4. fertig
 - Anschliessend Abgleich durch Alex
 
@@ -18,8 +18,10 @@ gb / th / lm / aw
 * Alex verlinkt derweil die Kontaktabzüge
 
 **Weitere Anliegen**
-* Leo würde gerne die Materialangaben der Shell-Daten verifizieren -> trifft sich mit Alex am Nachmittag um das Vorgehen zu besprechen
+* Leo würde gerne die Materialangaben der Shell-Daten verifizieren, ein Exportprozess ist aber ungeeignet -> Leo trifft sich mit Alex am Nachmittag um das Vorgehen mit Gruppeneditor zu besprechen
 
-* Leo hätte im CMS gerne eine Listenansicht zur [Synoptischen Darstellung der Datierungen von Œuvres](https://github.com/gtadigital/experimentaldesign-datacuration/issues/19) (alle Verzeichnisstufen) -> Thomas richtet ändert die bestehenden Listen-Ansichten
+* Leo hätte im CMS gerne eine Listenansicht zur [Synoptischen Darstellung der Datierungen von Œuvres](https://github.com/gtadigital/experimentaldesign-datacuration/issues/19) (über alle Verzeichnisstufen) -> Thomas ändert die bestehenden Listen-Ansichten um eine bessere/schneller Übersicht zu ermöglichen
+
+
 
 
