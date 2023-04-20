@@ -3,27 +3,25 @@
 gb / th / lm / aw / ls?
 
 
-**Stand Data Curation (Isler Team)**
+### Stand Data Curation (Isler Team)
 Überarbeitung Werktitel/Projekttitel de/en (@Leo)
 - laufend, import-fähige Daten sollten bis Anfang Woche vorliegen
 
 Verlinkung Archival Objects zu Œuvres (@Alex)
 - laufend, aber komplexer als angenommen
--  
 
 Verlinkung Literatur zu Œuvres (@Afra, @Alex)
 - wird zu späteren Zeitpunkt implementiert
 
-Links von AO zu Tprov werden von Alex / Giulia erstellt, 
-. worauf wird gelinkt?
+Verlinkung Archival Objects (Texte, 217-Tprov) (@Alex, @Giulia) 
+- laufend es stellt sich die Frage, wohin am besten verlinkt wird?
 
-Data Curation 
-- Shell Typo und Material -> muss manuell gemacht werden
+Data Curation Shell Typo und Material (@Leo)
+- laufend, muss aber manuell gemacht werden
 
-Thesaurus Umbennung
-
-WKT -> visualisieren
-
+Anpassung Thesaurus (@Thomas): 
+- Umbennen
+- erledigt  
 
 
 **Modellierung Œuvres**
@@ -41,6 +39,12 @@ Offene Fragen:
 
 Todos: 
 - Actors -> Bauherren   
+
+WKT -> visualisieren
+
+
+
+
 
 ![isler-mockup-deitingen-oeuvres](https://user-images.githubusercontent.com/30504518/233299503-9c23a507-b794-4216-9a79-ae579b01d17e.png)
 ![isler-mockup-deitingen-builtwork](https://user-images.githubusercontent.com/30504518/233299597-39d9a165-a2eb-4fdf-892d-760dda40bf04.png)
