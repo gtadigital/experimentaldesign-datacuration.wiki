@@ -9,16 +9,21 @@
 -- Ball liegt bei Giulia, Termin Anfangs Mai
 
 - Data Curation Shell Typo und Material (@Leo)
--- noch laufend, wird anfangs Mai gemacht
+-- noch laufend, wird nächste Woche gemacht (1. Woche Mai)
 
 
 **Update Data Curation** (Alex/Archiv)
-
+- Verlinkung AO / DO
+- Alex hat Daten geliefert, erste Beurteilung ist gut
+- dedizierte Filemaker Datei auf Server
+- 
+- definitiv meistens nur manuelles Alignment möglich, 
+- https://github.com/gtadigital/cms-datacuration/issues/32
 
 **Update Thesaurus** (Thomas)
 
 
-**Feedback Thesaurus** (Giulia)
+**Feedback Mockups** (Giulia)
 
 
 
