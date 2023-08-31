@@ -19,34 +19,37 @@
 
 
 
-## Todods for the meeting
-Reüort GB
+## Todos for the meeting
+
+
+**Report GB**
 - how to get the remaining data, e.g. Haus der Geschichte der Bundesrepublik Deutschland
 
 Review of `Verknüpfungen zwischen den Archivdokumenten (Modelle, Kontaktabzüge) und den entsprechenden realisierten Projekten/Bauten`
 - review briefly to make sure we model the correct data
-==> todo Archive / @th makes issues in the tracker
+- → todo Archive / @th makes issues in the tracker
+- → see https://github.com/gtadigital/experimentaldesign-datacuration/issues?q=label%3A%22Report+27.7.23+%2F+th%22+
 
 
 **Missing Alignment of Digital Objects**
 - currently, version 3 of the alignment is in process (due early September)
 - 217 is missing 
 - how do we deal with this? 
-==> we have a data problem, alignment for 217 need to revised after import (example 217-01474)
-==> gb/aw/th will revise together in week 5/9/23, @th action point
+- → we have a data problem, alignment for 217 need to revised after import (example 217-01474)
+- → gb/aw/th will revise together in week 5/9/23, @th action point
 
 **Display of Shell Information (EasyDB related)**
 - groups of shelle cannot be indexed properly  (EasyDB related)
 - do we need this at all? 
 - can we externalise the data (i.e. semantified but no longer alterable)? 
-==> not required! 
+- → not required! 
 
 **Specs for Search Functionality**
 - Display List
 * Title
 * Place
 * timespan
-==> ok
+- → ok
 
 - nested display _or_ separate display required (Œuvres, Built Works, Projects)?
 
@@ -56,20 +59,20 @@ Review of `Verknüpfungen zwischen den Archivdokumenten (Modelle, Kontaktabzüge
 * Year (construction/creation)
 * "Bauherr"
 * Shell Type / Dimension / Number?  
-==> ok
+- → ok
 
 
 **Selection of projects for Isler-specific list of Œuvres and Built Works**
 - selection is crucial for representation of the list
 - current selection originates from Rainer in 2021 
 - how do we get to an updated selection?
-==> we uns ONLY  actor=`Isler, Heinz` OR `Büro Isler`
-==> EasyDB Tag `Isler Selection' and content of `Wiss. Kommentar`is no longer relevant 
+- → we uns ONLY  actor=`Isler, Heinz` OR `Büro Isler`
+- → EasyDB Tag `Isler Selection' and content of `Wiss. Kommentar`is no longer relevant 
   
 **Project Remains in the Database**
 - Isler specific Images and Actors (Rainer)
 - how to deal with them? 
-==> gb says: do not show in portal, will check with @aw
+- → gb says: do not show in portal, will check with @aw
 
 
 
@@ -95,5 +98,5 @@ Review of `Verknüpfungen zwischen den Archivdokumenten (Modelle, Kontaktabzüge
 > 
 > Liebe Grüsse
 > Giulia
-[20230727_CMS_Review_GB.pdf](https://github.com/gtadigital/experimentaldesign-datacuration/files/12483674/20230727_CMS_Review_GB.pdf)
+> [20230727_CMS_Review_GB.pdf](https://github.com/gtadigital/experimentaldesign-datacuration/files/12483674/20230727_CMS_Review_GB.pdf)
 
